@@ -1,0 +1,27 @@
+import { Colors } from './src/constants/Colors';
+
+module.exports = {
+  content: ["./src/**/*.{js,jsx,ts,tsx}", "./App.{js,jsx,ts,tsx}"],
+  presets: [require("nativewind/preset")],
+  theme: {
+    extend: {
+      colors: {
+        light: {
+          primary: Colors.light.primary,
+          secondary: Colors.light.secondary,
+          tertiary: Colors.light.tertiary,
+          background: Colors.light.background,
+          text: Colors.light.text,
+        },
+        dark: {
+          primary: Colors.dark.primary,
+          secondary: Colors.dark.secondary,
+          tertiary: Colors.dark.tertiary,
+          background: Colors.dark.background,
+          text: Colors.dark.text,
+        },
+      },
+    },
+  },
+  plugins: [],
+}
