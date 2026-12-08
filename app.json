@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "components-app",
+    "name": "Componentes App Expo",
     "slug": "components-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -17,7 +17,8 @@
         "backgroundImage": "./assets/images/splash.png",
         "monochromeImage": "./assets/images/slide-1.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.ignaciotosini.expo_components_app"
     },
     "web": {
       "output": "server",
@@ -29,7 +30,7 @@
         "expo-splash-screen",
         {
           "backgroundColor": "#208AEF",
-          "image": "./assets/images/splash-icon.png",
+          "image": "./assets/images/splash.png",
           "imageWidth": 76
         }
       ],
@@ -38,6 +39,16 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "85391c3d-e8ec-4a08-a809-f967dc82d93c"
+      }
     }
   }
 }
